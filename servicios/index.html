@@ -14,7 +14,7 @@
     header { border-bottom: 1px solid var(--rule); }
     header .wrap, footer .wrap { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .45rem 1.5rem; padding-block: 1rem; }
     a { color: var(--primary); text-underline-offset: .2em; }
-    a:focus-visible { outline: 3px solid #ac4b05; outline-offset: 4px; }
+    :is(a, summary):focus-visible { outline: 3px solid #ac4b05; outline-offset: 4px; }
     h1, h2, h3, p { margin-top: 0; }
     h1 { max-width: 15ch; margin-bottom: 1.25rem; font-size: clamp(2.75rem, 7.5vw, 5.25rem); line-height: 1.04; letter-spacing: -.046em; }
     h2 { font-size: clamp(1.65rem, 4vw, 2.35rem); line-height: 1.16; letter-spacing: -.025em; }
@@ -31,6 +31,11 @@
     .services p { margin-bottom: 0; }
     .case { border-top: 1px solid var(--rule); }
     .case p:last-child, footer p { margin-bottom: 0; }
+    .quote-example { max-width: 40rem; padding: 1rem 1.25rem; background: var(--paper); border-left: 3px solid var(--primary); }
+    .quote-example summary { color: var(--primary); cursor: pointer; font-weight: 650; }
+    .quote-example dl { margin-block: .85rem; }
+    .quote-example dt { font-weight: 650; }
+    .quote-example dd { margin: 0 0 .4rem; }
     footer { background: var(--paper); }
     @media (max-width: 46rem) { .services { grid-template-columns: 1fr; } }
   </style>
@@ -47,7 +52,7 @@
       <div class="wrap">
         <h1 id="principal">Que te encuentren y puedan pedirte presupuesto.</h1>
         <p>Ayudo a pymes a mejorar su página web, aparecer en búsquedas de Google y ordenar las consultas que llegan. Soy desarrollador de software con más de 13 años de experiencia y trabajo en remoto desde Argentina.</p>
-        <div class="contact-options">
+        <div class="contact-options" id="contacto">
           <a class="action" href="mailto:mauri0686@gmail.com?subject=Consulta%20sobre%20servicios%20digitales&amp;body=Hola%2C%20Mauricio.%0A%0AMi%20negocio%20es%3A%20%0AQuiero%20mejorar%3A%20%0A">Escribime por correo</a>
           <a href="https://m.me/1585213081332767">Escribime por Messenger</a>
         </div>
@@ -68,6 +73,22 @@
           <h3>Automatización e IA</h3>
           <p>Registrá presupuestos, ventas y cobros en un mismo lugar. Automatizá respuestas frecuentes y pasá al equipo las consultas que necesitan una persona.</p>
         </article>
+      </div>
+    </section>
+    <section class="case" aria-labelledby="consulta-de-ejemplo">
+      <div class="wrap section">
+        <h2 id="consulta-de-ejemplo">Así te llegaría un pedido de presupuesto</h2>
+        <p>Un cliente quiere un toldo para el balcón. Desde el celular selecciona el tipo de trabajo, completa las medidas y agrega una foto para que puedas orientarlo en la primera respuesta.</p>
+        <details class="quote-example">
+          <summary>Ver la consulta de ejemplo</summary>
+          <dl>
+            <dt>Trabajo</dt><dd>Toldo retráctil para balcón</dd>
+            <dt>Medidas aproximadas</dt><dd>3 m de ancho por 2 m de salida</dd>
+            <dt>Localidad</dt><dd>Caseros, Buenos Aires</dd>
+            <dt>Foto</dt><dd>Vista del balcón desde adentro</dd>
+          </dl>
+          <p><a href="#contacto">Quiero recibir consultas así</a></p>
+        </details>
       </div>
     </section>
     <section class="case" aria-labelledby="presupuesto">
