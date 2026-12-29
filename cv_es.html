@@ -36,7 +36,7 @@
 
   .row{ display:grid; grid-template-columns:110px 1fr; gap:16px; }
   .prof-h{ font-size:19px; font-weight:800; line-height:1.25; color:var(--ink); margin-bottom:8px; }
-  .prof-p{ font-size:10.5px; color:#414a5c; }
+  .prof-p{ font-size:11px; color:#414a5c; }
 
   .stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin:18px 0 6px; }
   .stat{ padding:2px 14px; border-left:1px solid var(--line); }
@@ -55,13 +55,13 @@
   .exp .meta .c{ font-size:11px; font-weight:700; color:var(--blue); margin-top:3px; }
   .exp .meta .when{ font-size:9px; color:var(--muted); margin-top:8px; }
   .exp .body .lead{ font-size:11px; font-weight:700; margin-bottom:7px; }
-  .bul{ display:grid; grid-template-columns:14px 1fr; gap:2px; font-size:10px; color:#414a5c; margin-bottom:5px; }
+  .bul{ display:grid; grid-template-columns:14px 1fr; gap:2px; font-size:11px; color:#414a5c; margin-bottom:5px; }
   .bul .a{ color:var(--blue); font-weight:700; }
 
   .two{ display:grid; grid-template-columns:1fr 1fr; gap:26px; }
   .two h3{ font-size:14px; font-weight:700; }
   .two .co{ font-size:9px; font-weight:700; color:var(--blue); letter-spacing:.02em; margin:3px 0 7px; }
-  .two p{ font-size:10px; color:#414a5c; }
+  .two p{ font-size:11px; color:#414a5c; }
 
   .foot{ position:absolute; left:14mm; right:14mm; bottom:10mm; display:flex; justify-content:space-between; font-size:8px; letter-spacing:.16em; color:var(--muted); font-weight:600; }
 
@@ -75,12 +75,12 @@
 
   .tl{ position:relative; padding-left:18px; }
   .tl::before{ content:""; position:absolute; left:5px; top:4px; bottom:4px; width:2px; background:var(--navy); }
-  .tl .it{ position:relative; margin-bottom:15px; }
+  .tl .it{ position:relative; margin-bottom:8px; }
   .tl .it::before{ content:""; position:absolute; left:-16px; top:2px; width:9px; height:9px; border-radius:50%; background:#fff; border:2px solid var(--navy); }
   .tl .yr{ font-size:9px; letter-spacing:.08em; color:var(--muted); font-weight:600; }
   .tl .org{ font-size:12.5px; font-weight:700; margin-top:1px; }
   .tl .rl{ font-size:9px; font-weight:700; color:var(--ink); }
-  .tl .ds{ font-size:9.5px; color:#4b5468; margin-top:2px; }
+  .tl .ds{ font-size:10.5px; color:#4b5468; margin-top:2px; }
 
   .indbox{ background:var(--card); border-left:3px solid var(--navy); border-radius:0 6px 6px 0; padding:11px 14px; margin-top:6px; }
   .indbox .l{ font-size:8px; letter-spacing:.16em; color:var(--blue); font-weight:700; text-transform:uppercase; }
@@ -90,15 +90,21 @@
   .panel h2{ font-size:20px; font-weight:800; margin-bottom:14px; }
   .panel .grp{ margin-bottom:11px; }
   .panel .gk{ font-size:8px; letter-spacing:.14em; color:#8f9bb6; font-weight:700; text-transform:uppercase; }
-  .panel .gv{ font-size:10px; color:#dfe4ee; margin-top:3px; line-height:1.5; }
+  .panel .gv{ font-size:11px; color:#dfe4ee; margin-top:3px; line-height:1.5; }
   .panel .sep{ height:1px; background:#3c496b; margin:13px 0; }
   .panel .gk2{ font-size:8px; letter-spacing:.14em; color:#8f9bb6; font-weight:700; text-transform:uppercase; margin-top:11px; }
 
   .recos{ margin-top:20px; background:var(--card); border-radius:8px; padding:16px 18px; display:grid; grid-template-columns:120px 1fr 1fr; gap:22px; }
   .recos .lab{ font-size:8px; letter-spacing:.16em; color:var(--blue); font-weight:700; text-transform:uppercase; line-height:1.5; }
-  .recos .q{ font-style:italic; font-size:10px; color:#3b4557; display:block; }
+  .recos .q{ font-style:italic; font-size:10.5px; color:#3b4557; display:block; }
   .recos .who{ font-size:9px; font-weight:700; margin-top:8px; }
   .recos .verify{ font-size:8.5px; font-weight:700; color:var(--blue); letter-spacing:.08em; margin-top:10px; }
+  a{ color:inherit; text-decoration:none; }
+  .current{ display:flex; justify-content:space-between; align-items:center; background:var(--navy); color:white; border-radius:6px; margin-bottom:10px; padding:10px 16px; font-size:11px; }
+  .current b{ font-size:13px; }
+  .projects{ margin-top:12px; }
+  .projects p{ color:#414a5c; font-size:10.5px; margin-top:6px; }
+  .projects a{ color:var(--blue); font-weight:700; text-decoration:underline; }
 </style>
 </head>
 <body>
@@ -115,10 +121,11 @@
     </div>
     <div class="contact">
       <div class="yrs">13+ AÑOS · C# · .NET</div>
-      <a>mauri0686@gmail.com</a>
-      <a>linkedin.com/in/mauri0686</a>
-      <a>mauri0686.github.io</a>
-      <div class="loc">Buenos Aires · GMT-3 · Remoto EE. UU./LATAM</div>
+      <a href="mailto:mauri0686@gmail.com">mauri0686@gmail.com</a>
+      <a href="https://www.linkedin.com/in/mauri0686">linkedin.com/in/mauri0686</a>
+      <a href="https://github.com/mauri0686">github.com/mauri0686</a>
+      <a href="https://mauri0686.github.io/">mauri0686.github.io</a>
+      <div class="loc">Buenos Aires · GMT-3 · Remoto</div>
     </div>
   </div>
 
@@ -128,7 +135,7 @@
     <div class="label">Perfil / 01</div>
     <div>
       <div class="prof-h">Desarrollador de Software Senior &nbsp;|&nbsp; 13 años en .NET/C# &nbsp;|&nbsp; LLMs, RAG y agentes en producción</div>
-      <p class="prof-p">Tengo más de 13 años de experiencia en desarrollo de software. Desde 2023 trabajo de forma remota con un equipo de salud de EE. UU. y uso inglés todos los días. Antes lideré equipos distribuidos que trabajaban en sistemas de pagos y logística de transporte de valores. Mi trabajo incluye APIs, datos, frontend, pruebas y releases. Fuera de mi trabajo principal, desarrollo herramientas para programadores con Python, LLM, RAG y MCP.</p>
+      <p class="prof-p">Tengo 13 años de experiencia con C# y .NET. Entre 2023 y 2026 trabajé en inglés y de forma remota con un equipo de salud de EE. UU. Antes lideré equipos distribuidos en pagos y logística de caudales. Desarrollo APIs, servicios de datos, interfaces y herramientas con LLM, RAG y MCP.</p>
     </div>
   </div>
 
@@ -136,23 +143,24 @@
     <div class="stat"><div class="n">13</div><div class="k">Años</div><div class="d">trabajando con .NET</div></div>
     <div class="stat"><div class="n">8</div><div class="k">Desarrolladores</div><div class="d">mayor equipo liderado</div></div>
     <div class="stat"><div class="n">3+</div><div class="k">Años</div><div class="d">remoto con EE. UU.</div></div>
-    <div class="stat"><div class="n">8</div><div class="k">Países</div><div class="d">LATAM, Europa y EE.UU.</div></div>
+    <div class="stat"><div class="n">3</div><div class="k">Países del equipo</div><div class="d">Argentina, España y Perú</div></div>
   </div>
 
-  <div class="sec"><span class="num">01</span><span class="t">Hoy / Salud de EE. UU.</span></div>
+  <div class="sec"><span class="num">01</span><span class="t">Experiencia reciente</span></div>
+  <div class="current"><b>Desarrollador .NET Senior · Nimble</b><span>2026 – actualidad</span></div>
   <div class="exp">
     <div class="meta">
-      <div class="l">Experiencia seleccionada</div>
+      <div class="l">Salud en EE. UU.</div>
       <div class="r">Desarrollador de Software Senior</div>
       <div class="c">Homecare Homebase</div>
-      <div class="when">abr 2023 – actualidad · Contrato vía Kopius · Remoto · Equipo de EE. UU. en inglés</div>
+      <div class="when">2023 – 2026 · Contrato vía Kopius · Remoto · Equipo de EE. UU. en inglés</div>
     </div>
     <div class="body">
       <div class="lead">Funcionalidades clínicas para los productos HCHB Care+ y Patient Center.</div>
-      <div class="bul"><span class="a">↳</span><span>Desarrollo micro-frontends con Blazor WebAssembly para signos vitales, datos demográficos, revisión de visitas, evaluación física y documentación clínica (3+ años con Blazor).</span></div>
-      <div class="bul"><span class="a">↳</span><span>Integro clientes y APIs GraphQL tipados con HotChocolate, StrawberryShake, Dapper y SQL Server.</span></div>
-      <div class="bul"><span class="a">↳</span><span>Uso LaunchDarkly y CI/CD en Azure DevOps para liberar cambios de forma gradual. Pruebo con xUnit, bUnit, Moq y FluentAssertions.</span></div>
-      <div class="bul"><span class="a">↳</span><span>Trabajo diariamente en inglés con producto, diseño, ingeniería y QA de EE. UU., desde refinamiento hasta soporte productivo.</span></div>
+      <div class="bul"><span class="a">↳</span><span>Desarrollé micro-frontends con Blazor WebAssembly para signos vitales, datos demográficos, revisión de visitas, evaluación física y documentación clínica (3+ años con Blazor).</span></div>
+      <div class="bul"><span class="a">↳</span><span>Integré clientes y APIs GraphQL tipados con HotChocolate, StrawberryShake, Dapper y SQL Server.</span></div>
+      <div class="bul"><span class="a">↳</span><span>Usé LaunchDarkly y CI/CD en Azure DevOps para liberar cambios de forma gradual. Hice pruebas con xUnit, bUnit, Moq y FluentAssertions.</span></div>
+      <div class="bul"><span class="a">↳</span><span>Trabajé a diario en inglés con producto, diseño, ingeniería y QA de EE. UU., desde refinamiento hasta soporte productivo.</span></div>
     </div>
   </div>
 
@@ -160,7 +168,7 @@
   <div class="two">
     <div>
       <h3>Project Leader</h3>
-      <div class="co">Conekta · Pagos · jul 2022 – jul 2023</div>
+      <div class="co">Conekta · Pagos · 2022 – 2023</div>
       <p>Lideré 6 desarrolladores en una plataforma de pagos, haciendo de líder de entrega, Scrum master y analista. Definí y refiné historias de usuario junto a los product owners, traduciendo la necesidad de negocio en alcance técnico. Coordiné planificación, dependencias, bloqueos y releases con Scrum y Jira.</p>
     </div>
     <div>
@@ -170,7 +178,7 @@
     </div>
   </div>
 
-  <div class="foot"><span>EMAIL&nbsp;&nbsp;&nbsp;LINKEDIN&nbsp;&nbsp;&nbsp;PORTFOLIO</span><span>PÁGINA 1 / 2</span></div>
+  <div class="foot"><span><a href="mailto:mauri0686@gmail.com">EMAIL</a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mauri0686">LINKEDIN</a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/mauri0686">GITHUB</a>&nbsp;&nbsp;&nbsp;<a href="https://mauri0686.github.io/">PORTFOLIO</a></span><span>PÁGINA 1 / 2</span></div>
 </section>
 
 <!-- ============ PÁGINA 2 ============ -->
@@ -197,6 +205,13 @@
         <div class="l">Experiencia por industria</div>
         <div class="v">Salud / Pagos / Logística segura / E-commerce / Seguros / IVR</div>
       </div>
+      <div class="projects">
+        <div class="label">Proyectos personales</div>
+        <p><b>Realtime Logistics Dashboard · Angular 18</b> · <a href="https://mauri0686.github.io/realtime-logistics-dashboard-angular/">Demo</a> · <a href="https://github.com/mauri0686/realtime-logistics-dashboard-angular">Código</a><br>5.000 envíos en tiempo real con .NET 8, SignalR, scroll virtual y signals.</p>
+        <p><b>Realtime Logistics Dashboard · React 19</b> · <a href="https://mauri0686.github.io/realtime-logistics-dashboard-react/">Demo</a> · <a href="https://github.com/mauri0686/realtime-logistics-dashboard-react">Código</a><br>Actualizaciones en tiempo real, listas virtualizadas y rutas protegidas con pruebas en Playwright.</p>
+        <p><b>Netflix UI Clone · React 18</b> · <a href="https://mauri0686.github.io/NetflixFront/">Demo</a> · <a href="https://github.com/mauri0686/NetflixFront">Código</a><br>Integración con la API de TMDB, categorías y reproducción de tráileres.</p>
+        <p><b>AnswerForMe</b> · <a href="https://answerforme.io/">Demo</a><br>Agentes de IA para gestionar y responder conversaciones en redes sociales.</p>
+      </div>
     </div>
 
     <div class="panel">
@@ -204,12 +219,12 @@
       <div class="grp"><div class="gk">Backend / Arq.</div><div class="gv">C# · .NET 8 · .NET Framework · ASP.NET Core/MVC · Web API · REST · GraphQL · DDD · SOLID</div></div>
       <div class="grp"><div class="gk">Frontend</div><div class="gv">Blazor WebAssembly (3+ años) · Angular (3 años) · TypeScript · JavaScript · Telerik UI · Piral · HTML/CSS · React (proyectos personales)</div></div>
       <div class="grp"><div class="gk">Datos</div><div class="gv">SQL Server · Oracle · MySQL · Informix · MongoDB · Dapper</div></div>
-      <div class="grp"><div class="gk">Cloud / Entrega</div><div class="gv">Azure · Azure DevOps · CI/CD · Docker · Google Cloud · Git · LaunchDarkly · Jira</div></div>
+      <div class="grp"><div class="gk">Cloud / Entrega</div><div class="gv">Azure DevOps · CI/CD · Docker · Git · LaunchDarkly · Jira</div></div>
       <div class="grp"><div class="gk">Calidad</div><div class="gv">xUnit · bUnit · Moq · FluentAssertions · Code review · SonarQube · Debugging</div></div>
-      <div class="grp"><div class="gk">IA / Herramientas</div><div class="gv">Python · APIs de LLM (multi-modelo) · RAG · Agentes de IA · MCP</div></div>
+      <div class="grp"><div class="gk">IA / Herramientas</div><div class="gv">APIs de LLM (multi-modelo) · RAG · Agentes de IA · MCP</div></div>
       <div class="sep"></div>
       <div class="gk2">Formación</div><div class="gv">Estudios de Ingeniería en Sistemas<br>Universidad Abierta Interamericana · 2008 – 2011</div>
-      <div class="gk2">Idiomas</div><div class="gv">Español: nativo<br>Inglés: nivel profesional (uso diario con equipos de EE. UU. desde 2023)</div>
+      <div class="gk2">Idiomas</div><div class="gv">Español: nativo<br>Inglés: B2 (uso diario con equipos de EE. UU., 2023–2026)</div>
     </div>
   </div>
 
@@ -222,11 +237,11 @@
     <div>
       <span class="q">“Mauricio es un gran profesional, muy dedicado, responsable, inteligente, colaborativo, sabe escuchar y ayudar a sus compañeros.”</span>
       <div class="who">Fernando Matosinhos · Tech Lead, Full-Stack .NET</div>
-      <div class="verify">Ver en LinkedIn →</div>
+      <div class="verify"><a href="https://www.linkedin.com/in/mauri0686/details/recommendations/">Ver en LinkedIn →</a></div>
     </div>
   </div>
 
-  <div class="foot"><span>EMAIL&nbsp;&nbsp;&nbsp;LINKEDIN&nbsp;&nbsp;&nbsp;PORTFOLIO</span><span>PÁGINA 2 / 2</span></div>
+  <div class="foot"><span><a href="mailto:mauri0686@gmail.com">EMAIL</a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/mauri0686">LINKEDIN</a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/mauri0686">GITHUB</a>&nbsp;&nbsp;&nbsp;<a href="https://mauri0686.github.io/">PORTFOLIO</a></span><span>PÁGINA 2 / 2</span></div>
 </section>
 
 </body>
